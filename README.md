@@ -1,4 +1,19 @@
-# Rusoil - Сайт компании по оптовым поставкам топлива
+<div align="center">
+
+<img src="docs/cover.jpg" alt="Rusoil — оптовые поставки топлива" width="100%" />
+
+# Rusoil — оптовые поставки топлива
+
+**Корпоративный сайт компании Rusoil из Набережных Челнов: продукты, услуги, калькулятор стоимости, блог и форма заявки.**
+
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=white)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![B2B](https://img.shields.io/badge/B2B-fuel_supply-f97316?style=flat-square)](#)
+
+</div>
+
+---
 
 Современный веб-сайт для компании Rusoil, специализирующейся на оптовых поставках топлива в Набережных Челнах и Татарстане.
 
